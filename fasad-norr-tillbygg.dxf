@@ -2829,7 +2829,7 @@ textstyle21
  71
 0
  42
-188.7249999999999943
+200.0
   3
 
   4
@@ -2861,7 +2861,7 @@ textstyle22
  71
 0
  42
-200.0
+188.7249999999999943
   3
 
   4
@@ -4027,7 +4027,7 @@ Tillbyggnad
  41
 1.0
   7
-textstyle22
+textstyle21
  71
 0
  72
@@ -4261,7 +4261,7 @@ AcDbText
  40
 144.0
   1
-Efter samr\U+00e5d med
+Efter samr\U+00e5d med bebyggelseantikvarie
  50
 0.0
  41
@@ -4309,7 +4309,7 @@ AcDbText
  40
 144.0
   1
-V\U+00e4stra G\U+00f6talandsregionens bebyggelseantikvarie
+V\U+00e4stra G\U+00f6talandsregionens kulturf\U+00f6rvaltning
  50
 0.0
  41
@@ -4501,7 +4501,7 @@ AcDbText
  40
 160.0
   1
-2026-11-15
+2026-11-27
  50
 0.0
  41
@@ -14843,7 +14843,7 @@ Pl\U+00e5t S 8010-Y70R
  41
 1.0
   7
-textstyle21
+textstyle22
  71
 0
  72
@@ -16347,7 +16347,7 @@ AcDbXrecord
 280
 1
  40
-16293.8803938046803523
+6241.1776271643757354
   0
 XRECORD
   5
@@ -16359,7 +16359,7 @@ AcDbXrecord
 280
 1
  40
-31533.6280449417754426
+12078.5822100574878277
   0
 IMAGEDEF
   5

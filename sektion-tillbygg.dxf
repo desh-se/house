@@ -4409,7 +4409,7 @@ AcDbText
  40
 144.0
   1
-Efter samr\U+00e5d med 
+Efter samr\U+00e5d med bebyggelseantikvarie
  50
 0.0
  41
@@ -4457,7 +4457,7 @@ AcDbText
  40
 144.0
   1
-V\U+00e4stra G\U+00f6talandsregionens bebyggelseantikvarie
+V\U+00e4stra G\U+00f6talandsregionens kulturf\U+00f6rvaltning
  50
 0.0
  41
@@ -4649,7 +4649,7 @@ AcDbText
  40
 160.0
   1
-2026-11-15
+2026-11-27
  50
 0.0
  41
@@ -20853,7 +20853,7 @@ AcDbXrecord
 280
 1
  40
-7035.4904866603210394
+16781.4390253981000569
   0
 XRECORD
   5
@@ -20865,7 +20865,7 @@ AcDbXrecord
 280
 1
  40
-13615.819851263135206
+32477.2026979515867424
   0
 ENDSEC
   0

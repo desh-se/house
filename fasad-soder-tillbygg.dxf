@@ -1717,6 +1717,30 @@ AcDbSymbolTableRecord
 100
 AcDbLinetypeTableRecord
   2
+PLANT
+ 70
+0
+  3
+_/^ \_\^ \_
+ 72
+65
+ 73
+1
+ 40
+0.01
+ 49
+0.01
+ 74
+0
+  0
+LTYPE
+  5
+4F
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
 ACAD_ISO06W100
  70
 0
@@ -1758,30 +1782,6 @@ ISO long-dash triple-dot ____ ... ____ ... ____
 0
  49
 -2.9500000000000002
- 74
-0
-  0
-LTYPE
-  5
-4F
-100
-AcDbSymbolTableRecord
-100
-AcDbLinetypeTableRecord
-  2
-PLANT
- 70
-0
-  3
-_/^ \_\^ \_
- 72
-65
- 73
-1
- 40
-0.01
- 49
-0.01
  74
 0
   0
@@ -4909,7 +4909,7 @@ AcDbText
  40
 144.0
   1
-Efter samr\U+00e5d med 
+Efter samr\U+00e5d med bebyggelseantikvarie
  50
 0.0
  41
@@ -4957,7 +4957,7 @@ AcDbText
  40
 144.0
   1
-V\U+00e4stra G\U+00f6talandsregionens bebyggelseantikvarie
+V\U+00e4stra G\U+00f6talandsregionens kulturf\U+00f6rvaltning
  50
 0.0
  41
@@ -5149,7 +5149,7 @@ AcDbText
  40
 160.0
   1
-2026-11-15
+2026-11-27
  50
 0.0
  41
@@ -12779,7 +12779,7 @@ AcDbXrecord
 280
 1
  40
-8910.5062208781364461
+5596.7908035716318409
   0
 XRECORD
   5
@@ -12791,7 +12791,7 @@ AcDbXrecord
 280
 1
  40
-17244.547159444380668
+10831.4971743798505486
   0
 IMAGEDEF
   5

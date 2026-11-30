@@ -1867,17 +1867,17 @@ AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-MARK
+RACKE
  70
 0
  62
-8
+7
 420
-8355711
+16777215
   6
 CONTINUOUS
 370
-5
+13
 390
 F
   0
@@ -1911,17 +1911,17 @@ AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-RACKE
+MARK
  70
 0
  62
-7
+8
 420
-16777215
+8355711
   6
 CONTINUOUS
 370
-13
+5
 390
 F
   0
@@ -2153,13 +2153,13 @@ AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-GRUND
+SKORSTENSFOGAR
  70
 0
  62
-7
+8
 420
-16777215
+8355711
   6
 CONTINUOUS
 370
@@ -2175,13 +2175,13 @@ AcDbSymbolTableRecord
 100
 AcDbLayerTableRecord
   2
-SKORSTENSFOGAR
+GRUND
  70
 0
  62
-8
+7
 420
-8355711
+16777215
   6
 CONTINUOUS
 370
@@ -2361,7 +2361,7 @@ textstyle2
  71
 0
  42
-188.7249999999999943
+216.0
   3
 
   4
@@ -2393,7 +2393,7 @@ textstyle3
  71
 0
  42
-216.0
+200.0
   3
 
   4
@@ -2425,7 +2425,7 @@ textstyle4
  71
 0
  42
-200.0
+216.0
   3
 
   4
@@ -2457,7 +2457,7 @@ textstyle5
  71
 0
  42
-216.0
+160.0
   3
 
   4
@@ -2489,7 +2489,7 @@ textstyle6
  71
 0
  42
-160.0
+112.0
   3
 
   4
@@ -2521,7 +2521,7 @@ textstyle7
  71
 0
  42
-112.0
+180.0
   3
 
   4
@@ -2553,7 +2553,7 @@ textstyle8
  71
 0
  42
-180.0
+120.0
   3
 
   4
@@ -2585,7 +2585,7 @@ textstyle9
  71
 0
  42
-120.0
+180.0
   3
 
   4
@@ -2617,7 +2617,7 @@ textstyle10
  71
 0
  42
-180.0
+200.0
   3
 
   4
@@ -2649,7 +2649,7 @@ textstyle11
  71
 0
  42
-200.0
+160.0
   3
 
   4
@@ -2713,7 +2713,7 @@ textstyle13
  71
 0
  42
-160.0
+180.0
   3
 
   4
@@ -2745,7 +2745,7 @@ textstyle14
  71
 0
  42
-180.0
+112.0
   3
 
   4
@@ -2777,7 +2777,7 @@ textstyle15
  71
 0
  42
-112.0
+160.0
   3
 
   4
@@ -2809,7 +2809,7 @@ textstyle16
  71
 0
  42
-160.0
+120.0
   3
 
   4
@@ -2841,7 +2841,7 @@ textstyle17
  71
 0
  42
-120.0
+144.0
   3
 
   4
@@ -2873,7 +2873,7 @@ textstyle18
  71
 0
  42
-144.0
+120.0
   3
 
   4
@@ -2905,7 +2905,7 @@ textstyle19
  71
 0
  42
-188.7249999999999943
+180.0
   3
 
   4
@@ -2937,7 +2937,7 @@ textstyle20
  71
 0
  42
-120.0
+200.0
   3
 
   4
@@ -2969,7 +2969,7 @@ textstyle21
  71
 0
  42
-180.0
+112.0
   3
 
   4
@@ -3033,7 +3033,7 @@ textstyle23
  71
 0
  42
-112.0
+144.0
   3
 
   4
@@ -3065,7 +3065,7 @@ textstyle24
  71
 0
  42
-200.0
+180.0
   3
 
   4
@@ -3097,7 +3097,7 @@ textstyle25
  71
 0
  42
-144.0
+188.7249999999999943
   3
 
   4
@@ -3129,7 +3129,7 @@ textstyle26
  71
 0
  42
-180.0
+176.0000000000000284
   3
 
   4
@@ -3161,7 +3161,7 @@ textstyle27
  71
 0
  42
-176.0000000000000284
+112.0
   3
 
   4
@@ -3193,7 +3193,7 @@ textstyle28
  71
 0
  42
-112.0
+180.0
   3
 
   4
@@ -3225,7 +3225,7 @@ textstyle29
  71
 0
  42
-180.0
+112.0
   3
 
   4
@@ -3257,7 +3257,7 @@ textstyle30
  71
 0
  42
-112.0
+188.7249999999999943
   3
 
   4
@@ -3289,7 +3289,7 @@ textstyle31
  71
 0
  42
-188.7249999999999943
+200.0
   3
 
   4
@@ -3321,7 +3321,7 @@ textstyle32
  71
 0
  42
-200.0
+188.7249999999999943
   3
 
   4
@@ -4439,7 +4439,7 @@ FASTIGHET
  41
 1.0
   7
-textstyle20
+textstyle18
  71
 0
  72
@@ -4487,7 +4487,7 @@ G\U+00D6TEBORG S\U+00C4VEN\U+00C4S 152:5
  41
 1.0
   7
-textstyle3
+textstyle2
  71
 0
  72
@@ -4535,7 +4535,7 @@ PROJEKT
  41
 1.0
   7
-textstyle17
+textstyle16
  71
 0
  72
@@ -4583,7 +4583,7 @@ Tillbyggnad
  41
 1.0
   7
-textstyle4
+textstyle3
  71
 0
  72
@@ -4775,7 +4775,7 @@ Fasad mot v\U+00e4ster, tillbyggnad
  41
 1.0
   7
-textstyle32
+textstyle31
  71
 0
  72
@@ -4871,7 +4871,7 @@ Ulrika Lindh
  41
 1.0
   7
-textstyle18
+textstyle17
  71
 0
  72
@@ -4967,7 +4967,7 @@ RITAD AV
  41
 1.0
   7
-textstyle30
+textstyle29
  71
 0
  72
@@ -5015,7 +5015,7 @@ REVISION
  41
 1.0
   7
-textstyle15
+textstyle14
  71
 0
  72
@@ -5159,7 +5159,7 @@ AcDbText
  41
 1.0
   7
-textstyle16
+textstyle15
  71
 0
  72
@@ -5255,7 +5255,7 @@ A1
  41
 1.0
   7
-textstyle22
+textstyle20
  71
 0
  72
@@ -5697,7 +5697,7 @@ G\U+00D6TEBORG S\U+00C4VEN\U+00C4S 152:5
  41
 1.0
   7
-textstyle5
+textstyle4
  71
 0
  72
@@ -5745,7 +5745,7 @@ PROJEKT
  41
 1.0
   7
-textstyle9
+textstyle8
  71
 0
  72
@@ -5793,7 +5793,7 @@ Tillbyggnad
  41
 1.0
   7
-textstyle11
+textstyle10
  71
 0
  72
@@ -5889,7 +5889,7 @@ BYGGLOV
  41
 1.0
   7
-textstyle27
+textstyle26
  71
 0
  72
@@ -6027,13 +6027,13 @@ AcDbText
  40
 144.0
   1
-Efter samr\U+00e5d med 
+Efter samr\U+00e5d med bebyggelseantikvarie
  50
 0.0
  41
 1.0
   7
-textstyle25
+textstyle23
  71
 0
  72
@@ -6075,7 +6075,7 @@ AcDbText
  40
 144.0
   1
-V\U+00e4stra G\U+00f6talandsregionens bebyggelseantikvarie
+V\U+00e4stra G\U+00f6talandsregionens kulturf\U+00f6rvaltning
  50
 0.0
  41
@@ -6129,7 +6129,7 @@ Str\U+00F6mmensbergs Hantverk AB
  41
 1.0
   7
-textstyle13
+textstyle12
  71
 0
  72
@@ -6225,7 +6225,7 @@ REVISION
  41
 1.0
   7
-textstyle7
+textstyle6
  71
 0
  72
@@ -6267,13 +6267,13 @@ AcDbText
  40
 160.0
   1
-2026-11-15
+2026-11-27
  50
 0.0
  41
 1.0
   7
-textstyle6
+textstyle5
  71
 0
  72
@@ -6321,7 +6321,7 @@ SKALA
  41
 1.0
   7
-textstyle23
+textstyle21
  71
 0
  72
@@ -6369,7 +6369,7 @@ AcDbText
  41
 1.0
   7
-textstyle12
+textstyle11
  71
 0
  72
@@ -6417,7 +6417,7 @@ RITNINGSNUMMER
  41
 1.0
   7
-textstyle28
+textstyle27
  71
 0
  72
@@ -6465,7 +6465,7 @@ A4
  41
 1.0
   7
-textstyle24
+textstyle22
  71
 0
  72
@@ -6807,7 +6807,7 @@ AcDbText
  41
 1.0
   7
-textstyle8
+textstyle7
  71
 0
  72
@@ -7065,7 +7065,7 @@ AcDbText
  41
 1.0
   7
-textstyle21
+textstyle19
  71
 0
  72
@@ -7431,7 +7431,7 @@ AcDbText
  41
 1.0
   7
-textstyle29
+textstyle28
  71
 0
  72
@@ -7569,7 +7569,7 @@ AcDbText
  41
 1.0
   7
-textstyle14
+textstyle13
  71
 0
  72
@@ -7767,7 +7767,7 @@ AcDbText
  41
 1.0
   7
-textstyle10
+textstyle9
  71
 0
  72
@@ -7875,7 +7875,7 @@ m
  41
 1.0
   7
-textstyle26
+textstyle24
  71
 0
  72
@@ -14915,7 +14915,7 @@ AcDbMText
   1
 Material och f\U+00e4rg\Penligt ritning A3\P(fasad norr)
   7
-textstyle31
+textstyle30
  50
 0.0
  73
@@ -15887,7 +15887,7 @@ AcDbMText
   1
 Tillbyggnad
   7
-textstyle2
+textstyle32
  50
 90.0
  73
@@ -15959,7 +15959,7 @@ AcDbMText
   1
 Tillbyggnad
   7
-textstyle19
+textstyle25
  50
 0.0
  73
@@ -17341,7 +17341,7 @@ AcDbXrecord
 280
 1
  40
-14362.5615609489323106
+14949.2848153072445712
   0
 XRECORD
   5
@@ -17353,7 +17353,7 @@ AcDbXrecord
 280
 1
  40
-27795.9370689714087348
+28931.4255113247418194
   0
 IMAGEDEF
   5
